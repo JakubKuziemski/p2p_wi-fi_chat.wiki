@@ -1,1 +1,0 @@
-![](https://github.com/JakubKuziemski/p2p_wi-fi_chat/blob/master/images/struktura.png)
